@@ -42,5 +42,8 @@ spring:
   elasticsearch:
     uris: http://localhost:9200
 
-USER_NAME: FirstName_LastName # Replace with your name
-ID: Your_ID # Replace with your ID
+USER_NAME: basil_mohamed
+ID: 55-15009
+
+app:
+  description: "Smart E-Commerce Purchase API"
