@@ -4,8 +4,8 @@ WORKDIR /app
 
 COPY target/*.jar app.jar
 
-ENV USER_NAME=Docker_FirstName_LastName
-ENV ID=Docker_55_xxxx
+ENV USER_NAME=basil_mohamed
+ENV ID=55-15009
 
 EXPOSE 8080
 
