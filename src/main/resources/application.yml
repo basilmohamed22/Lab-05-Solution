@@ -46,5 +46,4 @@ USER_NAME: basil_mohamed
 ID: 55-15009
 
 app:
-  version: "1.0.0"
-  description: "Smart E-Commerce Platform"
+  description: "Smart E-Commerce Purchase API"
