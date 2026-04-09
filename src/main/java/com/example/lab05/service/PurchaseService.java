@@ -1,5 +1,13 @@
 package com.example.lab05.service;
 
+import java.time.Instant;
+import java.util.List;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.data.redis.core.RedisTemplate;
+import org.springframework.stereotype.Service;
+
 import com.example.lab05.dto.PurchaseRequest;
 import com.example.lab05.model.Product;
 import com.example.lab05.model.cassandra.SensorReading;
@@ -7,12 +15,6 @@ import com.example.lab05.model.cassandra.SensorReadingKey;
 import com.example.lab05.model.elastic.ProductDocument;
 import com.example.lab05.model.mongo.PurchaseReceipt;
 import com.example.lab05.repository.mongo.PurchaseReceiptRepository;
-import java.time.Instant;
-import java.util.List;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.springframework.data.redis.core.RedisTemplate;
-import org.springframework.stereotype.Service;
 
 @Service
 public class PurchaseService {
@@ -111,5 +113,9 @@ public class PurchaseService {
         }
 
         return saved;
+    }
+
+    public List<PurchaseReceipt> findByPersonName(String personName) {
+        return purchaseReceiptRepository.findByPersonName(personName);
     }
 }
